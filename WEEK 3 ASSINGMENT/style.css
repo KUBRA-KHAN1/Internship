@@ -1,7 +1,5 @@
 
-/* =================================
-   1. GENERAL STYLING
-================================= */
+/* GENERAL STYLING*/
 
 * {
     margin: 0;
@@ -24,9 +22,7 @@ body {
 }
 
 
-/* =================================
-   2. HEADER
-================================= */
+/* HEADER */
 
 header {
     background: linear-gradient(135deg, #172554, #2563eb);
@@ -49,9 +45,7 @@ header p {
 }
 
 
-/* =================================
-   3. NAVIGATION - FLEXBOX
-================================= */
+/* NAVIGATION - FLEXBOX */
 
 nav {
     display: flex;
@@ -85,9 +79,7 @@ nav a:hover {
 }
 
 
-/* =================================
-   4. MAIN CONTENT - CSS GRID
-================================= */
+/* MAIN CONTENT - CSS GRID */
 
 main {
     width: 100%;
@@ -101,9 +93,7 @@ main {
 }
 
 
-/* =================================
-   5. ALL SECTIONS
-================================= */
+/* ALL SECTIONS */
 
 section {
     background-color: white;
@@ -135,9 +125,7 @@ section p {
 }
 
 
-/* =================================
-   6. ABOUT ME
-================================= */
+/* ABOUT ME */
 
 #about {
     grid-column: 1 / -1;
@@ -168,9 +156,7 @@ section p {
 }
 
 
-/* =================================
-   7. GOALS AND INTERESTS
-================================= */
+/*  GOALS AND INTERESTS */
 
 #goals ul,
 #interests ul {
@@ -195,9 +181,7 @@ section p {
 }
 
 
-/* =================================
-   8. TIMETABLE
-================================= */
+/* TIMETABLE*/
 
 #timetable {
     grid-column: 1 / -1;
@@ -232,9 +216,7 @@ tbody tr:hover {
 }
 
 
-/* =================================
-   9. CONTACT FORM
-================================= */
+/* CONTACT FORM */
 
 #contact {
     grid-column: 1 / -1;
@@ -301,9 +283,7 @@ form button:hover {
 }
 
 
-/* =================================
-   10. FOOTER
-================================= */
+/* FOOTER */
 
 footer {
     background-color: #172554;
@@ -321,9 +301,7 @@ footer p {
 }
 
 
-/* =================================
-   11. TABLET RESPONSIVE DESIGN
-================================= */
+/* TABLET RESPONSIVE DESIGN */
 
 @media screen and (max-width: 768px) {
 
@@ -371,9 +349,7 @@ footer p {
 }
 
 
-/* =================================
-   12. MOBILE RESPONSIVE DESIGN
-================================= */
+/* MOBILE RESPONSIVE DESIGN */
 
 @media screen and (max-width: 480px) {
 
