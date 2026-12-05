@@ -122,3 +122,4 @@ taskInput.addEventListener("keydown", function(event) {
 
 // Display saved tasks when page loads
 render();
+console.log("To-Do List App is working successfully!");
