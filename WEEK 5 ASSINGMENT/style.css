@@ -1,0 +1,132 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f4;
+    color: #243333;
+}
+
+.header {
+    background: #0e5c5b;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+.header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.header p {
+    font-size: 15px;
+    color: #dcebea;
+}
+
+.container {
+    max-width: 900px;
+    margin: 45px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+.card h2 {
+    color: #0e5c5b;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #0e5c5b;
+    color: white;
+    text-align: left;
+    padding: 15px;
+}
+
+td {
+    padding: 15px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+tr:hover {
+    background: #f1f8f7;
+}
+
+.grade {
+    background: #e1f1ed;
+    color: #0e5c5b;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+.average {
+    margin-top: 30px;
+    background: #eaf4f1;
+    padding: 20px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.average h3 {
+    color: #0e5c5b;
+    margin-bottom: 10px;
+}
+
+.average p {
+    font-size: 28px;
+    font-weight: bold;
+    color: #0e5c5b;
+}
+
+.footer {
+    background: #0e5c5b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 25px auto;
+        padding: 0 12px;
+    }
+
+    .card {
+        padding: 15px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    th, td {
+        padding: 10px 6px;
+    }
+
+    .header h1 {
+        font-size: 23px;
+    }
+}
