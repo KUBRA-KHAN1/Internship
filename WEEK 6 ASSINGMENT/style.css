@@ -1,0 +1,291 @@
+
+/* =========================
+   1. GENERAL RESET
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   2. BODY
+========================= */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f1fa;
+    color: #29243b;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+
+/* =========================
+   3. MAIN CONTAINER
+========================= */
+
+.container {
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+
+/* =========================
+   4. HEADER
+========================= */
+
+header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+h1 {
+    font-size: 38px;
+    color: #65439b;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.subtitle {
+    font-size: 16px;
+    color: #777187;
+    line-height: 1.6;
+}
+
+
+/* =========================
+   5. FORM CARD
+========================= */
+
+.form-card {
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.06);
+    margin-bottom: 40px;
+}
+
+h2 {
+    font-size: 24px;
+    color: #65439b;
+    margin-bottom: 10px;
+}
+
+.description {
+    color: #85808e;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+
+/* =========================
+   6. FORM LABELS
+========================= */
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 9px;
+    color: #393247;
+}
+
+
+/* =========================
+   7. INPUT AND TEXTAREA
+========================= */
+
+input,
+textarea {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd6e8;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+    color: #29243b;
+    background: #ffffff;
+    margin-bottom: 22px;
+    transition: 0.3s;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+    line-height: 1.5;
+}
+
+
+/* =========================
+   8. INPUT FOCUS EFFECT
+========================= */
+
+input:focus,
+textarea:focus {
+    outline: none;
+    border-color: #8058b6;
+    box-shadow: 0 0 0 3px rgba(128, 88, 182, 0.12);
+}
+
+
+/* =========================
+   9. SUBMIT BUTTON
+========================= */
+
+button {
+    background: #7049a5;
+    color: #ffffff;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #51347f;
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   10. SUCCESS MESSAGE
+========================= */
+
+.success {
+    background: #e4f6e9;
+    color: #26763c;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 4px solid #39a653;
+}
+
+
+/* =========================
+   11. ERROR MESSAGE
+========================= */
+
+.error-box {
+    background: #fff0f0;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border-left: 4px solid #e04444;
+}
+
+.error {
+    color: #c62828;
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+
+/* =========================
+   12. MESSAGES SECTION
+========================= */
+
+.messages-section {
+    margin-top: 35px;
+}
+
+.messages-section h2 {
+    margin-bottom: 10px;
+}
+
+
+/* =========================
+   13. MESSAGE CARD
+========================= */
+
+.message-card {
+    background: #ffffff;
+    padding: 22px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    border-left: 5px solid #8058b6;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+    transition: 0.3s;
+}
+
+.message-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 20px rgba(0, 0, 0, 0.08);
+}
+
+.message-card h3 {
+    font-size: 18px;
+    color: #65439b;
+    margin-bottom: 12px;
+}
+
+.message-card p {
+    font-size: 15px;
+    color: #625d6b;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================
+   14. EMPTY MESSAGE
+========================= */
+
+.empty-message {
+    background: #ffffff;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    color: #85808e;
+}
+
+
+/* =========================
+   15. FOOTER
+========================= */
+
+footer {
+    text-align: center;
+    margin-top: 45px;
+    padding: 20px;
+    color: #898394;
+    font-size: 13px;
+}
+
+
+/* =========================
+   16. RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 25px 12px;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    h2 {
+        font-size: 21px;
+    }
+
+    .form-card {
+        padding: 20px;
+    }
+
+    .message-card {
+        padding: 18px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+}
